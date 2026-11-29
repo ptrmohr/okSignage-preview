@@ -25,9 +25,9 @@ html,body{margin:0;background:#151516;color:#ece3dc;font-family:system-ui,-apple
 .offerTitle{font-size:59px;font-weight:950;letter-spacing:-2px;white-space:nowrap;margin-top:34px}
 .offerRetro{font-size:32px;font-weight:790;margin:9px 0 13px;white-space:nowrap}.offerRetro strong{font-size:52px;font-weight:950}
 .price{font-size:37px;font-weight:900;white-space:nowrap;margin:0;line-height:1.08}.price.first{text-align:left;padding-left:15px;margin-top:6px}.price.second{text-align:right;padding-right:90px;margin-top:-24px;transform:translateY(-50px)}.price span{display:block}.price strong{display:block}
-.price strong{font-size:65px;letter-spacing:-3px}.price.second span{font-size:49px}
+.price strong{font-size:65px;letter-spacing:-3px}.price.first span,.price.second span{font-size:49px}
 .offerSmall{font-size:20px;font-weight:700;line-height:1.2;margin-top:15px}
-@keyframes preisblase-puls{0%,100%{transform:rotate(-30deg) scale(.45)}50%{transform:rotate(-30deg) scale(.9)}}
+@keyframes preisblase-puls{0%{transform:rotate(-30deg) scale(.45)}6.25%{transform:rotate(-45deg) scale(.50625)}18.75%{transform:rotate(-15deg) scale(.61875)}31.25%{transform:rotate(-45deg) scale(.73125)}43.75%{transform:rotate(-15deg) scale(.84375)}50%{transform:rotate(-30deg) scale(.9)}56.25%{transform:rotate(-45deg) scale(.84375)}68.75%{transform:rotate(-15deg) scale(.73125)}81.25%{transform:rotate(-45deg) scale(.61875)}93.75%{transform:rotate(-15deg) scale(.50625)}100%{transform:rotate(-30deg) scale(.45)}}
 @media(prefers-reduced-motion:reduce){.offer{animation:none;transform:rotate(-30deg) scale(.9)}}
 </style>
 </head>
@@ -40,8 +40,8 @@ html,body{margin:0;background:#151516;color:#ece3dc;font-family:system-ui,-apple
 <div class="offer" aria-label="Dauerangebot Franzbrötchen"><div class="offerShape"></div><div class="offerInner"></div><div class="offerText">
 <div class="offerTitle">DAUERANGEBOT</div>
 <div class="offerRetro">Preise wie in den <strong>90ern!</strong></div>
-<div class="price first"><span>Franzbrötchen</span><strong id="singlePrice">1,00 €</strong></div>
-<div class="price second"><span>3 Stück</span><strong id="triplePrice">2,50 €</strong></div>
+<div class="price first"><span>1Teil</span><strong id="singlePrice">1,00 €</strong></div>
+<div class="price second"><span>3Teile</span><strong id="triplePrice">2,50 €</strong></div>
 
 </div></div>
 </div></div></main>

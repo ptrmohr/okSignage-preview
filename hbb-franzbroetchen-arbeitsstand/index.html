@@ -27,9 +27,9 @@ html,body{margin:0;background:#151516;color:#ece3dc;font-family:system-ui,-apple
 .price{font-size:37px;font-weight:900;white-space:nowrap;margin:0;line-height:1.08}.price.first{text-align:left;padding-left:15px;margin-top:6px}.price.second{text-align:right;padding-right:90px;margin-top:-24px;transform:translateY(-50px)}.price span{display:block}.price strong{display:block}
 .price strong{font-size:65px;letter-spacing:-3px}.price.first span,.price.second span{font-size:49px}
 .offerSmall{font-size:20px;font-weight:700;line-height:1.2;margin-top:15px}
-@keyframes preisblase-puls{0%{transform:rotate(-30deg) scale(.45)}6.25%{transform:rotate(-45deg) scale(.50625)}18.75%{transform:rotate(-15deg) scale(.61875)}31.25%{transform:rotate(-45deg) scale(.73125)}43.75%{transform:rotate(-15deg) scale(.84375)}50%{transform:rotate(-30deg) scale(.9)}56.25%{transform:rotate(-45deg) scale(.84375)}68.75%{transform:rotate(-15deg) scale(.73125)}81.25%{transform:rotate(-45deg) scale(.61875)}93.75%{transform:rotate(-15deg) scale(.50625)}100%{transform:rotate(-30deg) scale(.45)}}
+@keyframes preisblase-puls{0%{transform:rotate(-30deg) scale(0.6)}6.25%{transform:rotate(-45deg) scale(0.6375)}18.75%{transform:rotate(-15deg) scale(0.7125)}31.25%{transform:rotate(-45deg) scale(0.7875)}43.75%{transform:rotate(-15deg) scale(0.8625)}50%{transform:rotate(-30deg) scale(0.9)}56.25%{transform:rotate(-45deg) scale(0.8625)}68.75%{transform:rotate(-15deg) scale(0.7875)}81.25%{transform:rotate(-45deg) scale(0.7125)}93.75%{transform:rotate(-15deg) scale(0.6375)}100%{transform:rotate(-30deg) scale(0.6)}}
 @media(prefers-reduced-motion:reduce){.offer{animation:none;transform:rotate(-30deg) scale(.9)}}
-.offer{transform:rotate(-30deg) scale(.45)}
+.offer{transform:rotate(-30deg) scale(.6)}
 .offer.pulsing{animation:preisblase-puls 3.5s ease-in-out 1}
 .pastryPiece{position:absolute;left:36px;width:530px;height:275px;background-image:url('../hbb-franzbroetchen-v02/assets/franzbroetchen_draufsicht_v02.png');background-size:530px 825px;background-repeat:no-repeat;transform-origin:center;pointer-events:none}
 .pastryPiece.spinning{z-index:20;animation:pastry-spin 1.8s ease-in-out 1}
